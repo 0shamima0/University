@@ -1,0 +1,45 @@
+# ========================
+# FRONTEND (React/Vite)
+# ========================
+node_modules/
+dist/
+.env
+.env.local
+.env.*.local
+
+# ========================
+# BACKEND (Django)
+# ========================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual Environment
+University_env/
+venv/
+env/
+
+# Django
+db.sqlite3
+media/
+staticfiles/
+
+# Migrations (optional - keep if needed)
+# */migrations/*
+# !*/migrations/__init__.py
+
+# ========================
+# GENERAL
+# ========================
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
+
+# Logs
+*.log
+
+# Python cache
+*.sqlite3
